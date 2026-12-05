@@ -1,0 +1,7 @@
+# Purpose: Excludes dependency, build, and local runtime artifacts from the repository.
+node_modules
+dist
+.venv
+__pycache__
+*.pyc
+.pytest_cache
